@@ -1,0 +1,16 @@
+[project]
+name = "balcony-wind-turbine"
+version = "0.1.0"
+description = "Small-scale 3D-printable balcony wind turbine (CAD, FEA, CFD, and 5V/1S Li-ion electrical design)"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "build123d==0.12.0",
+    "cadquery-ocp==7.9.3.1.1",
+    "numpy>=2.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]

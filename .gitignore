@@ -1,0 +1,32 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Generated CAD / slicer outputs (keep source scripts, generate exports in CI)
+cad/exports/*.stl
+cad/exports/*.step
+cad/exports/*.3mf
+*.FCBak
+*.FCStd1
+
+# Heavy FEA / CFD solver scratch files
+fea/**/*.frd
+fea/**/*.dat
+fea/**/*.inp
+fea/**/*.cvg
+fea/**/*.sta
+cfd/**/processor*/
+cfd/**/postProcessing/
+cfd/**/constant/polyMesh/
+
+# KiCad temp / backup files
+electrical/**/*-backups/
+electrical/**/*.lck
+electrical/**/*.kicad_prl
+electrical/**/*.kicad_pcb-bak
+electrical/**/*.kicad_sch-bak
